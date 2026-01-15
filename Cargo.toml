@@ -1,0 +1,18 @@
+[package]
+name = "crochet-impulsor-2000"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# ----------- Common ----------
+bevy = "0.18"
+rand = "0.9"
+
+# ----- Hitbox - Velocity -----
+bevy_rapier2d = { version = "0.32", features = [
+  "simd-stable",
+  "debug-render-2d",
+] }
+
+# ----------- Debug -----------
+bevy-inspector-egui = "0.36"
